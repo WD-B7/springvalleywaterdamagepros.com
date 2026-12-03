@@ -1,0 +1,21 @@
+{
+ "name": "Spring Valley Water Damage Pros",
+ "short_name": "SV Water Damage",
+ "description": "24/7 water damage restoration in Spring Valley, NY",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#F3EEE6",
+ "theme_color": "#262320",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
